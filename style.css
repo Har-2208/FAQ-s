@@ -1,0 +1,54 @@
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #74ebd5, #9face6);
+      padding: 40px;
+      color: #333;
+    }
+
+    .faq-section {
+      max-width: 800px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 30px 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .faq-title {
+      font-size: 2em;
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+      border-bottom: 3px solid #3498db;
+      padding-bottom: 10px;
+    }
+
+    ul.faq-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul.faq-list li {
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .question {
+      font-weight: bold;
+      font-size: 1.2em;
+      color: #2980b9;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .question:hover {
+      color: #1abc9c;
+    }
+
+    .answer {
+      margin-top: 8px;
+      font-size: 1em;
+      color: #555;
+      padding-left: 20px;
+    }
